@@ -1,0 +1,2 @@
+-- Placeholder file for initial database dump. 
+-- Replace this file content with your actual dump if you have one.
